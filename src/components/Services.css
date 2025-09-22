@@ -1,0 +1,63 @@
+.services {
+  background: #0f172a; /* dark navy */
+  padding: 5rem 2rem;
+  text-align: center;
+  color: #e5e7eb; /* light text */
+}
+
+.services-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #ffffff; /* bright white */
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: #9ca3af; /* muted gray */
+  margin-bottom: 3rem;
+}
+
+/* Grid Layout */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+/* Card */
+.service-card {
+  background: #1e293b; /* dark grayish navy */
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  background: #334155; /* slightly lighter on hover */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+/* Icon */
+.icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #38bdf8; /* cyan accent */
+}
+
+.service-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+  color: #f1f5f9; /* lighter text */
+}
+
+.service-card p {
+  font-size: 1rem;
+  color: #cbd5e1; /* grayish white */
+}
